@@ -1,0 +1,6 @@
+{
+  "name": "CAA Food Reservation",
+  "description": "Food Reservation system for CAA National High School students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
